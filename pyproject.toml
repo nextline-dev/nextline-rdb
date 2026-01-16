@@ -45,9 +45,9 @@ tests = [
 type-check = ["mypy<1.19"]  # 1.19 incompatible with strawberry-graphql 0.287.0
 
 [project.urls]
-Documentation = "https://github.com/simonsobs/nextline-rdb#readme"
-Issues = "https://github.com/simonsobs/nextline-rdb/issues"
-Source = "https://github.com/simonsobs/nextline-rdb"
+Documentation = "https://github.com/nextline-dev/nextline-rdb#readme"
+Issues = "https://github.com/nextline-dev/nextline-rdb/issues"
+Source = "https://github.com/nextline-dev/nextline-rdb"
 
 [project.entry-points."nextline_graphql"]
 rdb = "nextline_rdb:Plugin"

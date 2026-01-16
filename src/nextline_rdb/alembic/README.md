@@ -35,9 +35,9 @@ The folder includes the ORM models, tests of the models, Hypothesis strategies
 for the models, and the test of the strategies.
 
 - An example data migration:
-  [2024-06-10_10:15-5a61f247dd07.py](https://github.com/simonsobs/nextline-rdb/blob/v0.6.11/src/nextline_rdb/alembic/versions/2024-06-10_10%3A15-5a61f247dd07.py)
+  [2024-06-10_10:15-5a61f247dd07.py](https://github.com/nextline-dev/nextline-rdb/blob/v0.6.11/src/nextline_rdb/alembic/versions/2024-06-10_10%3A15-5a61f247dd07.py)
 - An example migration test:
-  [test_2024-06-10_12:02-15003e123b98.py](https://github.com/simonsobs/nextline-rdb/blob/v0.6.11/tests/alembic/migrations/test_2024-06-10_12%3A02-15003e123b98.py)
+  [test_2024-06-10_12:02-15003e123b98.py](https://github.com/nextline-dev/nextline-rdb/blob/v0.6.11/tests/alembic/migrations/test_2024-06-10_12%3A02-15003e123b98.py)
 
 ## Migration versions
 

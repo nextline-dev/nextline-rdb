@@ -3,9 +3,9 @@
 [![PyPI - Version](https://img.shields.io/pypi/v/nextline-rdb.svg)](https://pypi.org/project/nextline-rdb)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/nextline-rdb.svg)](https://pypi.org/project/nextline-rdb)
 
-[![Test Status](https://github.com/simonsobs/nextline-rdb/actions/workflows/unit-test.yml/badge.svg)](https://github.com/simonsobs/nextline-rdb/actions/workflows/unit-test.yml)
-[![Test Status](https://github.com/simonsobs/nextline-rdb/actions/workflows/type-check.yml/badge.svg)](https://github.com/simonsobs/nextline-rdb/actions/workflows/type-check.yml)
-[![codecov](https://codecov.io/gh/simonsobs/nextline-rdb/branch/main/graph/badge.svg)](https://codecov.io/gh/simonsobs/nextline-rdb)
+[![Test Status](https://github.com/nextline-dev/nextline-rdb/actions/workflows/unit-test.yml/badge.svg)](https://github.com/nextline-dev/nextline-rdb/actions/workflows/unit-test.yml)
+[![Test Status](https://github.com/nextline-dev/nextline-rdb/actions/workflows/type-check.yml/badge.svg)](https://github.com/nextline-dev/nextline-rdb/actions/workflows/type-check.yml)
+[![codecov](https://codecov.io/gh/nextline-dev/nextline-rdb/branch/main/graph/badge.svg)](https://codecov.io/gh/nextline-dev/nextline-rdb)
 
 A plugin for [nextline-graphql](https://github.com/nextline-dev/nextline-graphql).
 A relational database for nextline-graphql.
@@ -69,7 +69,7 @@ Check with a web browser at <http://localhost:8080/>.
 Create a Docker image.
 
 ```bash
-git clone git@github.com:simonsobs/nextline-rdb.git
+git clone git@github.com:nextline-dev/nextline-rdb.git
 cd nextline-rdb
 docker image build --tag nextline-rdb .
 ```
